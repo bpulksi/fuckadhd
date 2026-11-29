@@ -140,6 +140,26 @@ input[type="number"] { font-variant-numeric: tabular-nums; }
 .disclosure[open] summary::before { content: "–"; }
 .disclosure > div { padding: 0 var(--s4) var(--s4); }
 
+/* ---------- Companion ---------- */
+.companion { display: flex; align-items: center; gap: var(--s4); width: 100%; padding: var(--s3) var(--s4); text-align: left;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); cursor: pointer;
+  transition: border-color var(--t-med), background var(--t-med); }
+.companion:hover { border-color: var(--accent-line); }
+.companion img { flex: none; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; background: var(--surface-2);
+  border: 2px solid var(--line-strong); transition: border-color var(--t-med), transform var(--t-med) var(--ease); }
+.companion[data-mood="radiant"] img, .companion[data-mood="happy"] img { border-color: var(--accent); }
+.companion[data-mood="radiant"] img { animation: glow 2.4s ease-in-out infinite; }
+.companion[data-mood="worried"] img { border-color: var(--danger); }
+.companion[data-mood="sleepy"] img { opacity: 0.8; }
+@keyframes glow { 50% { box-shadow: 0 0 0 6px var(--accent-soft); } }
+.companion-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.companion-head { display: flex; align-items: center; gap: var(--s2); }
+.companion-line { color: var(--text-2); font-size: var(--fs-md); line-height: 1.45; }
+.upload-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); }
+.upload-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: var(--fs-xs); color: var(--muted); text-align: center; }
+.upload-cell img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--surface-2); border: 1px solid var(--line); }
+.upload-cell .btn { min-height: 30px; }
+
 /* ---------- Banner / countdown / wins ---------- */
 .banner { display: flex; gap: var(--s3); align-items: center; justify-content: space-between; padding: var(--s4);
   border-radius: var(--r-lg); background: var(--accent-soft); border: 1px solid var(--accent-line); }

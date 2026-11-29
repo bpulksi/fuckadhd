@@ -38,6 +38,7 @@ export function registerWin() {
   save();
   renderWinsLine();
   showBurst();
+  window.dispatchEvent(new Event("carl:win"));
 }
 
 export function renderDailyWisdom() {

@@ -56,6 +56,14 @@
       <p class="lede">The rest can wait.</p>
     </header>
 
+    <button id="companionCard" class="companion" type="button" data-mood="neutral" aria-live="polite" aria-label="Your companion. Tap for another line.">
+      <img id="companionImg" src="assets/companion/sara-neutral.svg" alt="" width="88" height="88">
+      <span class="companion-text">
+        <span class="companion-head"><strong id="companionName">Sara</strong><span id="companionMood" class="chip"></span></span>
+        <span id="companionLine" class="companion-line"></span>
+      </span>
+    </button>
+
     <div id="pinBanner" class="banner" role="status" hidden>
       <div>
         <strong>Connect your account</strong>
@@ -369,6 +377,22 @@
       <button class="btn btn-icon btn-quiet backBtn" type="button" aria-label="Back to tools"><svg class="icon"><use href="#i-back"/></svg></button>
       <h1 id="settingsTitle" tabindex="-1">Settings</h1>
     </header>
+
+    <section class="card" aria-labelledby="companionTitle">
+      <div class="card-head"><h2 id="companionTitle">Companion</h2><span class="meta">her mood follows your day</span></div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="companionNameInput">Name</label>
+          <input id="companionNameInput" maxlength="24" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="companionPersonality">Personality</label>
+          <select id="companionPersonality"></select>
+        </div>
+      </div>
+      <p class="hint">Use your own pictures: one per mood. They are stored only on this device, never uploaded. Moods without a picture use your Neutral picture, or the default art.</p>
+      <div id="companionUploads" class="upload-grid"></div>
+    </section>
 
     <section class="card" aria-labelledby="pinTitle">
       <div class="card-head"><h2 id="pinTitle">Access PIN</h2></div>

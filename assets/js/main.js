@@ -12,6 +12,7 @@ import { initBraindump } from "./features/braindump.js";
 import { initRemind } from "./features/remind.js";
 import { initSettings } from "./features/settings.js";
 import { initInsights } from "./features/insights.js";
+import { initCompanion } from "./features/companion.js";
 
 mountGeometry();
 
@@ -25,6 +26,7 @@ initBraindump();
 initRemind();
 initSettings();
 initInsights();
+initCompanion();
 
 onShow("home", () => {
   renderToday();

@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bpulksi.sara",
+    "sha256_cert_fingerprints": ["0C:CB:F3:72:CD:ED:20:D9:E0:41:7F:65:AD:4B:C1:83:EA:E3:C2:BE:86:B6:36:EF:8C:41:7B:91:3E:56:7D:D0"]
+  }
+}]

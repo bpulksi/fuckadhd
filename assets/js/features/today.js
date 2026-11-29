@@ -6,6 +6,7 @@ import { navigate } from "../core/router.js";
 import { toast } from "../ui/toast.js";
 import { getDeadlines } from "./deadlines.js";
 import { registerWin } from "./wins.js";
+import { renderCompanion } from "./companion.js";
 
 let plan = null;          // { date, energy, items: [{ id, text, done }] }
 let phase = "idle";       // idle | loading | ready | error
@@ -21,6 +22,7 @@ function hasTodayPlan() {
 export function renderToday() {
   $("todayDate").textContent = new Date().toLocaleDateString([], { weekday: "long", day: "numeric", month: "long" });
   $("pinBanner").hidden = hasPin();
+  renderCompanion({ plan: hasTodayPlan() ? plan : null });
 
   const loading = phase === "loading" && !plan;
   show("planSkeleton", loading);
